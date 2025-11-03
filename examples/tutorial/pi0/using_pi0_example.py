@@ -11,8 +11,8 @@ from lerobot.robots.so100_follower.so100_follower import SO100Follower
 MAX_EPISODES = 5
 MAX_STEPS_PER_EPISODE = 20
 
-device = torch.device("mps")  # or "cuda" or "cpu"
-model_id = "lerobot/pi0_base"
+device = torch.device("xpu")  # or "cuda" or "cpu"
+model_id = "/llm/models/pi0_base"
 
 model = PI0Policy.from_pretrained(model_id)
 

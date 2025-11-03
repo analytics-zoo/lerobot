@@ -37,7 +37,7 @@ from lerobot.utils.random_utils import set_seed  # noqa: E402
 from tests.utils import require_cuda  # noqa: E402
 
 
-@require_cuda
+# @require_cuda
 def test_policy_instantiation():
     # Create config
     set_seed(42)
@@ -113,7 +113,7 @@ def test_policy_instantiation():
         raise
 
 
-@require_cuda
+# @require_cuda
 def test_config_creation():
     """Test policy config creation through factory."""
     try:
